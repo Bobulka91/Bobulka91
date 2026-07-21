@@ -4,6 +4,8 @@ Jsem začínající Java a web vývojář z Brna. Po rekvalifikačním kurzu zam
 
 **Na čem jsem pracoval:**
 
+🏠 [Rodinný rozpočet](https://rodinny-rozpocet-frontend.onrender.com) ([repo](https://github.com/Bobulka91/rodinnyrozpocet)) – fullstack aplikace pro správu rodinných financí (Java 21, Spring Boot, React, MySQL, Docker). Reálně ji používá naše rodina.
+
 📋 **Evidence pojištění** – závěrečný projekt z rekvalifikačního kurzu ITnetwork, později rozdělený na samostatný [backend](https://github.com/Bobulka91/pojisteni-backend) (Spring Boot, Hibernate, MySQL) a [frontend](https://github.com/Bobulka91/pojisteni-frontend) (React). Původní verze: [EvidencePojisteni](https://github.com/Bobulka91/EvidencePojisteni-BeranekPavel)
 
 🔧 [kmbetonpumpy.cz](https://kmbetonpumpy.cz) – firemní web pro klienta, postavený na WordPressu od domény přes hosting až po SEO
@@ -27,6 +29,7 @@ IT mě baví a chci se v něm neustále zlepšovat. Jsem juniorní Java/Web výv
 
 **Praxe / Projekty**
 
+- **Rodinný rozpočet** (2026) – fullstack aplikace pro správu rodinných financí, reálně používaná rodinou – [live](https://rodinny-rozpocet-frontend.onrender.com) · [repo](https://github.com/Bobulka91/rodinnyrozpocet)
 - **Freelance Web Developer – KM Beton Pumpy s.r.o.** (02/2026 – dosud) – [kmbetonpumpy.cz](https://kmbetonpumpy.cz)
 - **Refaktoring Java/OOP kódu – PokeVault** (03/2026, technický úkol ve výběrovém řízení) – [repo](https://github.com/Bobulka91/pokevault)
 - **Search App – webový vyhledávač** (2026) – [live](https://search-app-qeqm.onrender.com) · [repo](https://github.com/Bobulka91/search-app)
