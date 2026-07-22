@@ -4,7 +4,7 @@ Jsem začínající Java a web vývojář z Brna. Po rekvalifikačním kurzu zam
 
 **Na čem jsem pracoval:**
 
-🏠 [Rodinný rozpočet](https://rodinny-rozpocet-frontend.onrender.com)  Fullstack aplikace pro správu rodinných financí (Java 21, Spring Boot, React, MySQL, Docker). Reálně ji používá naše rodina.
+🏠 [Rodinný rozpočet](https://rodinny-rozpocet-frontend.onrender.com) ([repo](https://github.com/Bobulka91/rodinny-rozpocet)) Fullstack aplikace pro správu rodinných financí (Java 21, Spring Boot, React, MySQL, Docker). Reálně ji používá naše rodina.
 
 📋 **Evidence pojištění** – závěrečný projekt z rekvalifikačního kurzu ITnetwork, později rozdělený na samostatný [backend](https://github.com/Bobulka91/pojisteni-backend) (Spring Boot, Hibernate, MySQL) a [frontend](https://github.com/Bobulka91/pojisteni-frontend) (React). Původní verze: [EvidencePojisteni](https://github.com/Bobulka91/EvidencePojisteni-BeranekPavel)
 
