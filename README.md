@@ -25,7 +25,19 @@ Brno · HPP / stáž
 
 **Profil**
 
-IT mě baví a chci se v něm neustále zlepšovat. Jsem juniorní Java/Web vývojář s rekvalifikačním certifikátem (ITnetwork, 213 hodin), který svoje znalosti aktivně přetváří do praxe. Samostatně jsem navrhl a spravuji firemní web pro klienta (WordPress), včetně řešení reálného bezpečnostního incidentu (odstranění malwaru a skrytého backdooru). Vytvořil jsem také webovou aplikaci v Node.js nasazenou na produkčním serveru. Hledám svou první pracovní příležitost.
+## O mně
+
+Zdravím, jmenuji se Pavel. V IT jsem teprve na začátku a ještě se hodně učím. Java a webový vývoj mě baví a každý den zjišťuji, kolik toho ještě neumím. Právě proto mě to táhne dál.
+
+K IT jsem se dostal trochu oklikou. Vyučil jsem se mechanikem plynových zařízení a později jsem si dálkově dodělal maturitu z provozní techniky. Dlouhá léta pracuji rukama ve výrobě, kde se učím přesnosti, zodpovědnosti a práci podle postupů. Programování mě oslovilo tím, že když něco postavím, hned vidím, jestli to funguje, a to mám rád.
+
+Programování se věnuji ve volných chvílích vedle práce, rodiny a dobrovolných hasičů. Už patnáct let jsem dobrovolným hasičem, kde jsem se naučil spolehlivosti, práci v týmu a zachovat klid, když se věci nevyvíjejí podle plánu.
+
+Vedle práce jsem absolvoval 213hodinový akreditovaný kurz Javy (ITnetwork) a navazující kurz práce s AI nástroji. Od té doby se učím sám na vlastních projektech, jak mi čas dovolí.
+
+Když mě něco opravdu baví, učím se to rychleji, a u programování to platí. Když narazím na problém, snažím se nevzdat. Hledám příčinu, zkouším různé cesty, ptám se a většinou to nakonec vyřeším. Vím, že nejsem žádný expert, ale rád věci dotáhnu do konce. AI nástroje používám jako mentora, aby mi pomáhaly chápat, co se v kódu děje a proč, ne jen ho kopírovat.
+
+Hledám první juniorskou příležitost (Java / Spring Boot, Brno a okolí, kancelář nebo hybrid), kde se můžu učit od zkušenějších kolegů a časem být týmu k užitku.
 
 **Praxe / Projekty**
 
