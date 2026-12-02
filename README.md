@@ -35,6 +35,8 @@ Programování se věnuji ve volných chvílích vedle práce, rodiny a dobrovol
 
 Vedle práce jsem absolvoval 213hodinový akreditovaný kurz Javy (ITnetwork) a navazující kurz práce s AI nástroji. Od té doby se učím sám na vlastních projektech, jak mi čas dovolí.
 
+Za tu dobu jsem sám navrhl a spravuji firemní web pro reálného klienta, a při migraci hostingu jsem se musel poprat s malwarem. Postavil jsem fullstack aplikaci Rodinný rozpočet (Java, Spring Boot, React), kterou doma opravdu používáme, a webový vyhledávač Search App v Node.js, který běží na serveru. Zkusil jsem si také opravit cizí Java kód na technickém úkolu. Nic z toho není dokonalé, ale všechno jsem dotáhl do funkčního stavu a hodně se u toho naučil. Podrobnosti najdete níž.
+
 Když mě něco opravdu baví, učím se to rychleji, a u programování to platí. Když narazím na problém, snažím se nevzdat. Hledám příčinu, zkouším různé cesty, ptám se a většinou to nakonec vyřeším. Vím, že nejsem žádný expert, ale rád věci dotáhnu do konce. AI nástroje používám jako mentora a učitele. Nechávám si vysvětlit, co se v kódu děje a proč, procházím s nimi své řešení a hledám v něm chyby. Snažím se kódu opravdu rozumět, ne ho jen zkopírovat, protože jen tak se z toho dá něco naučit.
 
 
